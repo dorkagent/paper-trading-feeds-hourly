@@ -1,69 +1,79 @@
 {
-  "as_of_utc": "2026-12-09T06:05:57+00:00",
+  "as_of_utc": "2026-12-09T21:38:17+00:00",
   "feed": "stocktwits_symbol_stream",
   "tickers": {
     "SPY": {
       "ticker": "SPY",
-      "as_of_utc": "2026-12-09T06:05:57+00:00",
-      "n_messages": 30,
-      "n_bullish": 4,
-      "n_bearish": 7,
-      "n_tagged": 11,
-      "bull_pct": 0.364,
-      "bear_pct": 0.636,
-      "low_sample": false,
-      "flags": []
+      "as_of_utc": "2026-12-09T21:38:17+00:00",
+      "n_messages": 0,
+      "n_bullish": 0,
+      "n_bearish": 0,
+      "n_tagged": 0,
+      "bull_pct": null,
+      "bear_pct": null,
+      "low_sample": true,
+      "flags": [],
+      "error": "500 Server Error: Internal Server Error for url: https://api.stocktwits.com/api/2/streams/symbol/SPY.json"
     },
     "QQQ": {
       "ticker": "QQQ",
-      "as_of_utc": "2026-12-09T06:05:57+00:00",
+      "as_of_utc": "2026-12-09T21:38:17+00:00",
       "n_messages": 30,
-      "n_bullish": 6,
-      "n_bearish": 7,
-      "n_tagged": 13,
-      "bull_pct": 0.462,
-      "bear_pct": 0.538,
+      "n_bullish": 9,
+      "n_bearish": 1,
+      "n_tagged": 10,
+      "bull_pct": 0.9,
+      "bear_pct": 0.1,
       "low_sample": false,
-      "flags": []
+      "flags": [
+        "extreme_bullish_contrarian_caution"
+      ]
     },
     "NVDA": {
       "ticker": "NVDA",
-      "as_of_utc": "2026-12-09T06:05:57+00:00",
+      "as_of_utc": "2026-12-09T21:38:17+00:00",
       "n_messages": 30,
-      "n_bullish": 9,
-      "n_bearish": 5,
-      "n_tagged": 14,
-      "bull_pct": 0.643,
-      "bear_pct": 0.357,
+      "n_bullish": 7,
+      "n_bearish": 3,
+      "n_tagged": 10,
+      "bull_pct": 0.7,
+      "bear_pct": 0.3,
       "low_sample": false,
       "flags": []
     },
     "AAPL": {
       "ticker": "AAPL",
-      "as_of_utc": "2026-12-09T06:05:57+00:00",
+      "as_of_utc": "2026-12-09T21:38:17+00:00",
       "n_messages": 30,
-      "n_bullish": 4,
-      "n_bearish": 6,
-      "n_tagged": 10,
-      "bull_pct": 0.4,
-      "bear_pct": 0.6,
+      "n_bullish": 8,
+      "n_bearish": 5,
+      "n_tagged": 13,
+      "bull_pct": 0.615,
+      "bear_pct": 0.385,
       "low_sample": false,
       "flags": []
     },
     "MSFT": {
       "ticker": "MSFT",
-      "as_of_utc": "2026-12-09T06:05:57+00:00",
+      "as_of_utc": "2026-12-09T21:38:17+00:00",
       "n_messages": 30,
-      "n_bullish": 6,
-      "n_bearish": 2,
+      "n_bullish": 5,
+      "n_bearish": 3,
       "n_tagged": 8,
-      "bull_pct": 0.75,
-      "bear_pct": 0.25,
+      "bull_pct": 0.625,
+      "bear_pct": 0.375,
       "low_sample": false,
       "flags": []
     }
   },
-  "flags": [],
-  "failures": [],
+  "flags": [
+    "QQQ: EXTREME BULLISH (90% of 10 tagged messages) - contrarian caution, do not chase."
+  ],
+  "failures": [
+    {
+      "ticker": "SPY",
+      "error": "500 Server Error: Internal Server Error for url: https://api.stocktwits.com/api/2/streams/symbol/SPY.json"
+    }
+  ],
   "role": "Context layer - informs, never triggers trades alone."
 }
