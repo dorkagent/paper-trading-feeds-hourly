@@ -3120,3 +3120,8 @@
 {"as_of_utc": "2026-12-19T22:30:05+00:00", "ticker": "NVDA", "n_messages": 30, "n_bullish": 10, "n_bearish": 1, "n_tagged": 11, "bull_pct": 0.909, "bear_pct": 0.091, "low_sample": false}
 {"as_of_utc": "2026-12-19T22:30:05+00:00", "ticker": "AAPL", "n_messages": 30, "n_bullish": 6, "n_bearish": 1, "n_tagged": 7, "bull_pct": 0.857, "bear_pct": 0.143, "low_sample": false}
 {"as_of_utc": "2026-12-19T22:30:05+00:00", "ticker": "MSFT", "n_messages": 30, "n_bullish": 3, "n_bearish": 2, "n_tagged": 5, "bull_pct": 0.6, "bear_pct": 0.4, "low_sample": false}
+{"as_of_utc": "2026-12-20T01:24:14+00:00", "ticker": "SPY", "n_messages": 30, "n_bullish": 3, "n_bearish": 6, "n_tagged": 9, "bull_pct": 0.333, "bear_pct": 0.667, "low_sample": false}
+{"as_of_utc": "2026-12-20T01:24:14+00:00", "ticker": "QQQ", "n_messages": 30, "n_bullish": 4, "n_bearish": 4, "n_tagged": 8, "bull_pct": 0.5, "bear_pct": 0.5, "low_sample": false}
+{"as_of_utc": "2026-12-20T01:24:14+00:00", "ticker": "NVDA", "n_messages": 30, "n_bullish": 13, "n_bearish": 0, "n_tagged": 13, "bull_pct": 1.0, "bear_pct": 0.0, "low_sample": false}
+{"as_of_utc": "2026-12-20T01:24:14+00:00", "ticker": "AAPL", "n_messages": 30, "n_bullish": 4, "n_bearish": 2, "n_tagged": 6, "bull_pct": 0.667, "bear_pct": 0.333, "low_sample": false}
+{"as_of_utc": "2026-12-20T01:24:14+00:00", "ticker": "MSFT", "n_messages": 30, "n_bullish": 3, "n_bearish": 1, "n_tagged": 4, "bull_pct": null, "bear_pct": null, "low_sample": true}
