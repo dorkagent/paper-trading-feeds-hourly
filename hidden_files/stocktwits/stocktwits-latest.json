@@ -1,66 +1,66 @@
 {
-  "as_of_utc": "2027-01-01T20:25:55+00:00",
+  "as_of_utc": "2027-01-02T01:35:26+00:00",
   "feed": "stocktwits_symbol_stream",
   "tickers": {
     "SPY": {
       "ticker": "SPY",
-      "as_of_utc": "2027-01-01T20:25:55+00:00",
+      "as_of_utc": "2027-01-02T01:35:26+00:00",
       "n_messages": 30,
-      "n_bullish": 3,
+      "n_bullish": 1,
       "n_bearish": 4,
-      "n_tagged": 7,
-      "bull_pct": 0.429,
-      "bear_pct": 0.571,
+      "n_tagged": 5,
+      "bull_pct": 0.2,
+      "bear_pct": 0.8,
       "low_sample": false,
       "flags": []
     },
     "QQQ": {
       "ticker": "QQQ",
-      "as_of_utc": "2027-01-01T20:25:55+00:00",
+      "as_of_utc": "2027-01-02T01:35:26+00:00",
       "n_messages": 30,
-      "n_bullish": 4,
+      "n_bullish": 2,
       "n_bearish": 6,
-      "n_tagged": 10,
-      "bull_pct": 0.4,
-      "bear_pct": 0.6,
+      "n_tagged": 8,
+      "bull_pct": 0.25,
+      "bear_pct": 0.75,
       "low_sample": false,
       "flags": []
     },
     "NVDA": {
       "ticker": "NVDA",
-      "as_of_utc": "2027-01-01T20:25:55+00:00",
+      "as_of_utc": "2027-01-02T01:35:26+00:00",
       "n_messages": 30,
-      "n_bullish": 9,
+      "n_bullish": 4,
       "n_bearish": 4,
-      "n_tagged": 13,
-      "bull_pct": 0.692,
-      "bear_pct": 0.308,
+      "n_tagged": 8,
+      "bull_pct": 0.5,
+      "bear_pct": 0.5,
       "low_sample": false,
       "flags": []
     },
     "AAPL": {
       "ticker": "AAPL",
-      "as_of_utc": "2027-01-01T20:25:55+00:00",
+      "as_of_utc": "2027-01-02T01:35:26+00:00",
       "n_messages": 30,
-      "n_bullish": 7,
-      "n_bearish": 1,
-      "n_tagged": 8,
-      "bull_pct": 0.875,
-      "bear_pct": 0.125,
+      "n_bullish": 5,
+      "n_bearish": 5,
+      "n_tagged": 10,
+      "bull_pct": 0.5,
+      "bear_pct": 0.5,
       "low_sample": false,
       "flags": [
-        "extreme_bullish_contrarian_caution"
+        "sudden_bearish_flip"
       ]
     },
     "MSFT": {
       "ticker": "MSFT",
-      "as_of_utc": "2027-01-01T20:25:55+00:00",
+      "as_of_utc": "2027-01-02T01:35:26+00:00",
       "n_messages": 30,
       "n_bullish": 11,
-      "n_bearish": 1,
-      "n_tagged": 12,
-      "bull_pct": 0.917,
-      "bear_pct": 0.083,
+      "n_bearish": 2,
+      "n_tagged": 13,
+      "bull_pct": 0.846,
+      "bear_pct": 0.154,
       "low_sample": false,
       "flags": [
         "extreme_bullish_contrarian_caution"
@@ -68,8 +68,8 @@
     }
   },
   "flags": [
-    "AAPL: EXTREME BULLISH (88% of 8 tagged messages) - contrarian caution, do not chase.",
-    "MSFT: EXTREME BULLISH (92% of 12 tagged messages) - contrarian caution, do not chase."
+    "AAPL: SUDDEN BEARISH FLIP (bearish share 12% -> 50% since 2027-01-01T20:25:55+00:00) - review any holding.",
+    "MSFT: EXTREME BULLISH (85% of 13 tagged messages) - contrarian caution, do not chase."
   ],
   "failures": [],
   "role": "Context layer - informs, never triggers trades alone."
